@@ -1,0 +1,115 @@
+.ui-state-highlight {
+    height: 40px;          /* igual que tu .area */
+    background: #f0f0f0;   /* color de marcador */
+    border: 2px dashed #ccc;
+    margin-bottom: 10px;
+}
+
+/* Fondo general */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Contenedor del input */
+#input-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#nueva-tarea {
+    width: 250px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#agregar-tarea {
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: none;
+    background: #ffca28;
+    color: #333;
+    cursor: pointer;
+    margin-left: 5px;
+    font-weight: bold;
+}
+
+#agregar-tarea:hover {
+    background: #ffc107;
+}
+
+/* Contenedor de las tareas */
+#lista-tareas {
+    position: relative; /* permite posicionamiento absoluto de las tareas */
+}
+
+/* Cada tarea estilo post-it */
+.area {
+    position: absolute;   /* importante para mover libremente */
+    width: 200px;
+    min-height: 80px;
+    height: auto;
+    background: #fffa87;
+    border: 1px solid #e6e600;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 3px 3px 6px rgba(0,0,0,0.2);
+    cursor: move;
+    overflow: hidden;
+}
+
+/* Texto de la tarea */
+.texto-tarea {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 10px;
+    word-wrap: break-word; /* fuerza que el texto largo se ajuste al ancho */
+    white-space: normal;   /* permite saltos de línea */
+}
+
+/* Input de edición */
+.cambiar {
+    width: 100%;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Botones editar / eliminar */
+button.editar, button.eliminar {
+    padding: 5px 8px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button.editar {
+    background: #42a5f5;
+    color: #fff;
+}
+
+button.editar:hover {
+    background: #1e88e5;
+}
+
+button.eliminar {
+    background: #ef5350;
+    color: #fff;
+}
+
+button.eliminar:hover {
+    background: #e53935;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Tareas</title>
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+  <!--el link y el script de abajo son para añadir jquery ui para hacer que las tareas se muevan-->
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+</head>
+<body>
+  <h1>Mi Lista de Tareas</h1>
+
+  <div id="input-container">
+    <input type="text" id="nueva-tarea" placeholder="Escribe una tarea">
+    <button id="agregar-tarea">Agregar</button>
+  </div>
+
+  <div id="lista-tareas">
+  </div>
+
+  <script src="../jquery/guardarTarea.js"></script>
+  <script src="../jquery/cargarTarea.js"></script>
+  <script src="../jquery/script.js"></script>
+</body>
+</html>
